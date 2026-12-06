@@ -1,0 +1,14 @@
+# comfyui-kit
+
+> Typed Rust client for the ComfyUI HTTP API: queue workflows, track history, fetch generations. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [comfyui-kit](https://docs.rs/comfyui-kit): v0.2.3, Typed Rust client for the ComfyUI HTTP API: queue workflows, track history, fetch generations
+
+## Docs
+
+- [comfyui-kit site](https://comfyui-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/comfyui-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
