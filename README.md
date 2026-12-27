@@ -67,3 +67,12 @@ binary preview frames surface as `ProgressEvent::Binary`.
   in the ComfyUI editor where it belongs.
 
 Apache-2.0. Part of the [WyattAu](https://github.com/WyattAu) toolkit estate.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Scope and requirements contract | `REQUIREMENTS.md` |
+| Workspace manifest | `Cargo.toml` |
+| Crate manifest | `crates/comfyui-kit/Cargo.toml` |
+| Implementation | `crates/comfyui-kit/src/` |
